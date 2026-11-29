@@ -91,3 +91,20 @@
   nav{max-height:calc(100dvh - 65px);overflow-y:auto}
 }
 @media(prefers-reduced-motion:reduce){.projects .project-grid,.pricing .pricing-grid{scroll-behavior:auto}}
+
+/* Public case studies, separate from the illustrative gallery. */
+.live-projects { scroll-margin-top: 5rem; }
+.live-projects-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; align-items:stretch; }
+.live-project { min-width:0; display:flex; flex-direction:column; overflow:hidden; }
+.live-project figure { margin:0; background:#0b1b31; border-bottom:1px solid rgba(137,180,255,.16); }
+.live-project figure img { display:block; width:100%; height:auto; aspect-ratio:48/25; object-fit:cover; }
+.live-project-content { display:flex; flex-direction:column; flex:1; align-items:flex-start; }
+.live-project-link { margin-top:auto; }
+.live-project .chips { margin-bottom:18px; }
+@media (max-width:700px) {
+  .live-projects-grid { grid-template-columns:1fr; gap:16px; }
+}
+
+.live-jump { display:inline-block; margin-top:8px; color:#86e9ff; text-underline-offset:3px; text-decoration:underline; }
+.live-jump:focus-visible { outline:2px solid #86e9ff; outline-offset:4px; }
+
