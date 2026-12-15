@@ -108,3 +108,31 @@
 .live-jump { display:inline-block; margin-top:8px; color:#86e9ff; text-underline-offset:3px; text-decoration:underline; }
 .live-jump:focus-visible { outline:2px solid #86e9ff; outline-offset:4px; }
 
+
+/* Vitrina: un solo recorrido con fotos por proyecto. */
+.portfolio-cases{position:relative}
+.portfolio-cases .legacy-anchor{position:absolute;top:0;scroll-margin-top:92px}
+.portfolio-cases .live-projects-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:start}
+.portfolio-cases .case-card,.portfolio-cases .case-secondary{display:block;min-width:0;overflow:hidden}
+.portfolio-cases figure{margin:0}
+.portfolio-cases figure a{display:block;background:#121823;overflow:hidden}
+.portfolio-cases figure img{display:block;width:100%;aspect-ratio:1.92;object-fit:contain;object-position:center}
+.portfolio-cases .case-photo-grid img,.portfolio-cases .case-process img{object-fit:contain;object-position:center}
+.portfolio-cases figcaption{padding:6px 12px;background:#171d29;color:#e0e5f0;font-size:.81rem;line-height:1.4;min-height:2.05rem}
+.portfolio-cases .case-card .project-content{padding:18px}
+.portfolio-cases .case-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.portfolio-cases .case-actions .button{max-width:100%;white-space:normal}
+.portfolio-cases .case-gallery{border-top:1px solid #394152;margin-top:14px}
+.portfolio-cases .case-gallery summary{cursor:pointer;min-height:44px;padding:11px 2px;color:#ffc084;font-weight:700}
+.portfolio-cases .case-photo-grid{display:grid;gap:12px;padding:0 0 12px}
+.portfolio-cases .case-photo-grid figure{overflow:hidden;border:1px solid #394152;border-radius:9px}
+.portfolio-cases a:focus-visible,.portfolio-cases summary:focus-visible{outline:2px solid #ffb472;outline-offset:-2px}
+.portfolio-cases .case-process{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center;margin-top:28px;padding:clamp(16px,3vw,32px);background:#151c29;border:1px solid #394152;border-radius:16px}
+.portfolio-cases .case-process h3,.portfolio-cases .case-more h3{font-size:clamp(1.45rem,4vw,2rem);line-height:1.1;margin:10px 0}
+.portfolio-cases .case-process figure{overflow:hidden;border-radius:10px}
+.portfolio-cases .case-more{margin-top:36px}
+.portfolio-cases .case-more-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.portfolio-cases .case-secondary img{aspect-ratio:2.2;object-fit:contain;object-position:center}
+.portfolio-cases .case-secondary h4{font-size:1.18rem;margin:0 0 8px}
+@media(max-width:1000px){.portfolio-cases .live-projects-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:660px){.portfolio-cases .live-projects-grid,.portfolio-cases .case-process,.portfolio-cases .case-more-grid{grid-template-columns:1fr}.portfolio-cases .case-process{gap:14px}.portfolio-cases .case-card .project-content{padding:16px}}
